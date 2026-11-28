@@ -5,6 +5,36 @@
 {% if siteSettings.favicon %}
 <link rel="icon" href="{{ siteSettings.favicon }}">
 {% endif %}
+
+{% set metaDescription = description or "MULTIVERSE Games is a free-to-play game studio with 10+ years of experience and 15+ titles shipped, building racing, strategy, sports, and action games." %}
+{% set shareImage = siteSettings.siteUrl + (ogImage or siteSettings.defaultOgImage) %}
+<meta name="description" content="{{ metaDescription }}">
+<link rel="canonical" href="{{ siteSettings.siteUrl }}{{ page.url }}">
+{% if noindex %}
+<meta name="robots" content="noindex, nofollow">
+{% endif %}
+
+<meta property="og:site_name" content="MULTIVERSE Games">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ metaDescription }}">
+<meta property="og:url" content="{{ siteSettings.siteUrl }}{{ page.url }}">
+<meta property="og:image" content="{{ shareImage }}">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ title }}">
+<meta name="twitter:description" content="{{ metaDescription }}">
+<meta name="twitter:image" content="{{ shareImage }}">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "MULTIVERSE Games",
+  "url": "{{ siteSettings.siteUrl }}",
+  "logo": "{{ siteSettings.siteUrl }}{{ siteSettings.favicon }}"
+}
+</script>
 <link rel="stylesheet" href="/css/style.css">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
