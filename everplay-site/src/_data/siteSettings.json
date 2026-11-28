@@ -1,4 +1,6 @@
 {
   "supportEmail": "support@multiversegames.net",
-  "favicon": "/images/uploads/multiverse_favicon.png"
+  "favicon": "/images/uploads/multiverse_favicon.png",
+  "siteUrl": "https://multiversegames.net",
+  "defaultOgImage": "/images/uploads/multiverse_games_logo_under_1mb.png"
 }
