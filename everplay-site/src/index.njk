@@ -1,9 +1,30 @@
 ---
 layout: base.njk
 title: MULTIVERSE | Game Library
+description: Browse the MULTIVERSE Games library of free-to-play titles, including Driftarmor, 3 Kingdoms, Soccer Fever, and more — racing, strategy, sports, and action games.
 activeNav: home
 permalink: /
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
+{%- for game in games %}
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index }},
+      "item": {
+        "@type": "VideoGame",
+        "name": "{{ game.title }}"{% if game.genre %},
+        "genre": "{{ game.genre }}"{% endif %}{% if game.image %},
+        "image": "{{ siteSettings.siteUrl }}{{ game.image }}"{% endif %}
+      }
+    }{% if not loop.last %},{% endif %}
+{%- endfor %}
+  ]
+}
+</script>
 <main class="pt-36 pb-section_padding">
 <div class="mx-auto px-gutter max-w-container_max_width">
 {% if home.heading and (home.heading | trim) %}

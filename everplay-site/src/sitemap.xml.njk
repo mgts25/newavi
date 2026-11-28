@@ -1,0 +1,14 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in collections.all %}
+{%- if not p.data.noindex and not p.url.startsWith('/admin') %}
+  <url>
+    <loc>{{ siteSettings.siteUrl }}{{ p.url }}</loc>
+  </url>
+{%- endif %}
+{%- endfor %}
+</urlset>
