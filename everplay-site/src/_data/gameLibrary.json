@@ -98,10 +98,7 @@
       "icon": "ac_unit",
       "accent": "tertiary-container",
       "comingSoon": false,
-      "hidden": false,
-      "video": "/images/uploads/SnowSquad_video_compressed.mp4",
-      "image": "/images/uploads/SnowSquad_background.png",
-      "appIcon": "/images/uploads/SNOWSQUAD_AppIcon.png"
+      "hidden": false
     },
     {
       "genre": "Sports",
