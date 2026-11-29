@@ -98,7 +98,7 @@
       "icon": "ac_unit",
       "accent": "tertiary-container",
       "comingSoon": true,
-      "hidden": true
+      "hidden": false
     },
     {
       "genre": "Sports",
