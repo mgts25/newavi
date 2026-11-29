@@ -97,8 +97,9 @@
       "price": "Coming Soon",
       "icon": "ac_unit",
       "accent": "tertiary-container",
-      "comingSoon": true,
-      "hidden": false
+      "comingSoon": false,
+      "hidden": false,
+      "video": "/images/uploads/SnowSquad_video_compressed.mp4"
     },
     {
       "genre": "Sports",
